@@ -1,1 +1,1 @@
-android
+gitignore proibido enviar para o repositório github
